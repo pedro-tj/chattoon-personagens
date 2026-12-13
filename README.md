@@ -1,17 +1,18 @@
 # Personagens do ChatToon
 
 Personagens personalizados para o [ChatToon](https://github.com/ruscher/ChatToon),
-o coapresentador 3D de lives. Cada arquivo `.js` aqui é um personagem completo:
-uma classe que estende `Character` (de `rig.js`), no mesmo formato dos
-personagens que já vêm no ChatToon.
+o coapresentador 3D de lives. Cada arquivo `.js` desta coleção é um personagem
+completo: uma classe que estende `Character` (de `rig.js`) e pode ser usada no
+mesmo formato dos personagens que já vêm no ChatToon.
 
 ## Como usar
 
 1. Abra o ChatToon e vá em **Personagens › Personagem personalizado**
    (recurso do PR ruscher/ChatToon#14).
-2. Abra o arquivo do personagem aqui no GitHub, copie todo o código.
-3. Cole no campo, dê um nome, escolha de quem a voz e a personalidade começam
-   e clique em **Salvar e colocar no ar**.
+2. Abra o arquivo do personagem desejado nesta página, copie todo o código e
+   cole no campo do ChatToon.
+3. Dê um nome ao personagem, escolha a voz e a personalidade inicial e clique
+   em **Salvar e colocar no ar**.
 
 > ⚠️ **Cuidado com código de terceiros.** Código de personagem é um programa
 > que roda no seu computador, dentro do overlay. Só cole código de quem você
@@ -21,17 +22,25 @@ personagens que já vêm no ChatToon.
 
 ## Personagens
 
-| Arquivo | Quem é | Gestos |
+| Arquivo | Personagem | Destaques |
 |---|---|---|
-| `zebra.js` | Zebra de cartola | pant, wag, tilt |
-| `leao.js` | Leão fofinho de juba-nuvem | roar, wag, tilt |
+| [`zebra.js`](zebra.js) | Zebra quadrúpede em pé | Listras, focinho escuro, corpo apoiado no chão e gestos de pant, wag e tilt |
+| [`leao.js`](leao.js) | Leão fofinho de juba-nuvem | Cabeça grande, orelhas redondas, bochechas rosadas e gestos de roar, wag e tilt |
+| [`caocartola.js`](caocartola.js) | Lobinho sentado de cartola | Aparência elegante, cartola com faixa dourada e animações de rabo, orelhas, patas e fala |
 
 ## Criando o seu
 
-Copie um dos arquivos como ponto de partida, troque as formas, cores e gestos,
-e compartilhe com um pull request aqui — ou guarde no seu próprio repositório
-e mande o link para quem quiser usar.
+1. Copie um dos arquivos como ponto de partida.
+2. Troque formas, cores, proporções e animações.
+3. Mantenha a exportação da classe principal e a integração com `Character`,
+   `rig.js` e as APIs usadas pelo personagem base.
+4. Compartilhe o resultado por pull request ou publique no seu próprio
+   repositório.
 
-Autor: Pedro Bezerra ([@pedro-tj](https://github.com/pedro-tj),
-canal [youtube.com/@pedro_bezerra](https://youtube.com/@pedro_bezerra)).
-Licença: GPL-3.0, como o ChatToon.
+Ao enviar um personagem novo, inclua na tabela acima o nome do arquivo, uma
+descrição curta e seus principais gestos.
+
+---
+
+Mantido por Pedro Bezerra ([@pedro-tj](https://github.com/pedro-tj)).
+Visite o canal [youtube.com/@pedro_bezerra](https://youtube.com/@pedro_bezerra).
