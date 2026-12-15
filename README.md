@@ -33,6 +33,8 @@ mesmo formato dos personagens que já vêm no ChatToon.
 | [`robo.js`](robo.js) | Robôzinho de bancada | Cabeça redonda, olhos enormes e barriga-medidor |
 | [`roboquadrado.js`](roboquadrado.js) | Robôzinho de bancada de cabeça retangular | Cabeça quadradinha de cantos arredondados, rostinho-tela e barriga-medidor |
 | [`tubarao.js`](tubarao.js) | Tubarão fofinho nadando no ar | Boca articulada com dentinhos, cauda em meia-lua e gestos de swim, chomp e tilt |
+| [`tucano.js`](tucano.js) | Tucano de bico grande empoleirado | Bico laranja enorme que abre ao falar, garganta branca e gestos de flap, hop e tilt |
+| [`pinguim.js`](pinguim.js) | Pinguim de óculos | Estrutura do Tux com óculos redondos de armação escura |
 
 ## Criando o seu
 
