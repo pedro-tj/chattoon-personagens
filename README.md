@@ -32,6 +32,7 @@ mesmo formato dos personagens que já vêm no ChatToon.
 | [`macaco.js`](macaco.js) | Macaco fofinho apoiado no chão | Cabeça grande, orelhas redondas e bochechas rosadas |
 | [`robo.js`](robo.js) | Robôzinho de bancada | Cabeça redonda, olhos enormes e barriga-medidor |
 | [`roboquadrado.js`](roboquadrado.js) | Robôzinho de bancada de cabeça retangular | Cabeça quadradinha de cantos arredondados, rostinho-tela e barriga-medidor |
+| [`tubarao.js`](tubarao.js) | Tubarão fofinho nadando no ar | Boca articulada com dentinhos, cauda em meia-lua e gestos de swim, chomp e tilt |
 
 ## Criando o seu
 
