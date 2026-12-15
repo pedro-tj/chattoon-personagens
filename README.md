@@ -28,6 +28,10 @@ mesmo formato dos personagens que já vêm no ChatToon.
 | [`leao.js`](leao.js) | Leão fofinho de juba-nuvem | Cabeça grande, orelhas redondas, bochechas rosadas e gestos de roar, wag e tilt |
 | [`caocartola.js`](caocartola.js) | Lobinho sentado de cartola | Aparência elegante, cartola com faixa dourada e animações de rabo, orelhas, patas e fala |
 | [`capivara.js`](capivara.js) | Capivara fofinha sentada no chão | Focinho quadrado escuro, corpo rechonchudo e gestos de chill, earWiggle e tilt |
+| [`araraazul.js`](araraazul.js) | Arara-azul | Corpo no chão e bico articulado de duas mandíbulas |
+| [`macaco.js`](macaco.js) | Macaco fofinho apoiado no chão | Cabeça grande, orelhas redondas e bochechas rosadas |
+| [`robo.js`](robo.js) | Robôzinho de bancada | Cabeça redonda, olhos enormes e barriga-medidor |
+| [`roboquadrado.js`](roboquadrado.js) | Robôzinho de bancada de cabeça retangular | Cabeça quadradinha de cantos arredondados, rostinho-tela e barriga-medidor |
 
 ## Criando o seu
 
