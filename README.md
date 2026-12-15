@@ -27,6 +27,7 @@ mesmo formato dos personagens que já vêm no ChatToon.
 | [`zebra.js`](zebra.js) | Zebra quadrúpede em pé | Listras, focinho escuro, corpo apoiado no chão e gestos de pant, wag e tilt |
 | [`leao.js`](leao.js) | Leão fofinho de juba-nuvem | Cabeça grande, orelhas redondas, bochechas rosadas e gestos de roar, wag e tilt |
 | [`caocartola.js`](caocartola.js) | Lobinho sentado de cartola | Aparência elegante, cartola com faixa dourada e animações de rabo, orelhas, patas e fala |
+| [`capivara.js`](capivara.js) | Capivara fofinha sentada no chão | Focinho quadrado escuro, corpo rechonchudo e gestos de chill, earWiggle e tilt |
 
 ## Criando o seu
 
