@@ -35,6 +35,7 @@ mesmo formato dos personagens que já vêm no ChatToon.
 | [`tubarao.js`](tubarao.js) | Tubarão fofinho nadando no ar | Boca articulada com dentinhos, cauda em meia-lua e gestos de swim, chomp e tilt |
 | [`tucano.js`](tucano.js) | Tucano de bico grande empoleirado | Bico laranja enorme que abre ao falar, garganta branca e gestos de flap, hop e tilt |
 | [`pinguim.js`](pinguim.js) | Pinguim de óculos | Estrutura do Tux com óculos redondos de armação escura |
+| [`vaquinhabranca.js`](vaquinhabranca.js) | Vaquinha Branca fofinha sentada | Focinho rosa, chifres curtos, coleira vermelha com sino dourado que balança e gestos de moo, earFlop e bellShake |
 
 ## Criando o seu
 
