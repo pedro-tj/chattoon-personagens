@@ -36,6 +36,7 @@ mesmo formato dos personagens que já vêm no ChatToon.
 | [`tucano.js`](tucano.js) | Tucano de bico grande empoleirado | Bico laranja enorme que abre ao falar, garganta branca e gestos de flap, hop e tilt |
 | [`pinguim.js`](pinguim.js) | Pinguim de óculos | Estrutura do Tux com óculos redondos de armação escura |
 | [`vaquinhabranca.js`](vaquinhabranca.js) | Vaquinha Branca fofinha sentada | Focinho rosa, chifres curtos, coleira vermelha com sino dourado que balança e gestos de moo, earFlop e bellShake |
+| [`oncajaguar.js`](oncajaguar.js) | Onça-pintada Amazônica | Pelagem dourada com rosetas pintadas, colar de miçangas coloridas com pingente dourado, rabo longo com anéis e gestos de roar, earTwitch e pawRaise |
 
 ## Criando o seu
 
